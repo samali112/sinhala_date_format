@@ -1,0 +1,7 @@
+name: sinhala_date_format
+description: A small Dart package to show dates in Sinhala.
+version: 0.1.0
+repository: https://github.com/samali112/sinhala_date_format
+
+environment:
+  sdk: ^3.0.0
